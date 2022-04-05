@@ -1,4 +1,3 @@
-# Saving Useful Search Results
 Your code currently finds a given number of GitHub users that match the search criteria. Now, let’s focus on turning the search results into a usable format that you could potentially pass to another program or give to a human.
 
 Instead of returning the entire GitHub Search API JSON response, let’s only save:
