@@ -1,4 +1,3 @@
-# Building a Simple Search Program
 Now that you know how to search for users with GitHub’s API using Python, it’s time to write a program to run customizable search queries.
 
 We want to search based on 3 criteria:
