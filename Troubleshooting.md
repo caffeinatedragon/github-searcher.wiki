@@ -33,6 +33,6 @@ If the search results don’t seem like they match your criteria, you can test o
 
 https://github.com/search?q=followers:%3E=1000+repos:%3E=10+language:python&type=users.
 
-[[/images/sample-search-results.png]]
+[[/images/sample-search-results.jpg]]
 
 Check out GitHub’s [Search API Troubleshooting](https://docs.github.com/en/search-github/getting-started-with-searching-on-github/troubleshooting-search-queries) and [Searching Users](https://docs.github.com/en/search-github/searching-on-github/searching-users) documentation for more information and tips.
