@@ -1,9 +1,8 @@
-# Troubleshooting
 If you’re running into problems with the code snippets in this tutorial, copy the code into a new Python file, create a new virtual environment, and try running it from there.
 
 If you’re still having problems, first determine if your issue comes from the GitHub API call or the Python program. Try making the same API call by pasting the URL into your browser. If you get the expected response, then your problem is most likely with the Python code. If you do not get the expected response, you’ll need to fix the GitHub API call.
 
-## Python Common Problems
+# Python Common Problems
 * Make sure you are using Python 3. The code was written using Python 3.9.7, and it should work for Python 3.6+.
     * To check your Python version:
         ```bash
@@ -23,7 +22,7 @@ If you’re still having problems, first determine if your issue comes from the 
         $ conda list | grep 'requests\|pandas'
         ```
 
-## GitHub Common Problems
+# GitHub Common Problems
 * Make sure your Internet connection is stable.
 * Make sure you’re using https not http.
 * Make sure you’re not encoding the `:` and `+` characters in your query string.
