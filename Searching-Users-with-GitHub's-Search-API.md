@@ -1,5 +1,3 @@
-# Searching Users with GitHub's Search API
-
 [GitHub’s Search API](https://docs.github.com/en/rest/reference/search) works by finding matches to a **query string** passed in the API request. All users that match the criteria in the query string will be returned in JSON format. You can combine multiple query strings in one request by using `+` (the plus character).
 
 You can use **additional parameters** to more narrowly tailor your search results, such as to only grab a certain number of results.
